@@ -1,0 +1,8 @@
+Logs/
+__pycache__/
+*.pyc
+.env
+.env.*
+venv/
+ecommerce_serverless_proj_env/
+configurations.py
